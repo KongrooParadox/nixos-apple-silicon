@@ -34,8 +34,8 @@ let
           domain = "gitlab.freedesktop.org";
           owner = "asahi";
           repo = "linux";
-          tag = "asahi-7.3.10-1";
-          hash = "sha256-CQ7uTWAvFJZgLZ72w7mXF3Zm/6w1sE12iDF5TgIHSgg=";
+          rev = "31f16a7e405993631cefda7a90e7c902f105b5f5";
+          hash = "sha256-FEE6avgsWqFVTn75AePl//XuWR3QcAuFaz0jvU6ZEaw=";
         };
 
         kernelPatches = [
